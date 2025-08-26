@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-
+import { APP_NAME } from '../environment';
 const WelcomePage = () => {
   const [currentSlide, setCurrentSlide] = useState(0);
   const [touchStart, setTouchStart] = useState(null);
@@ -23,7 +23,7 @@ const WelcomePage = () => {
   const slides = [
     {
       id: 1,
-      title: "Welcome to KabadiWala",
+      title: "Welcome to "+APP_NAME,
       subtitle: "Your Digital Scrap Collection Partner",
       description: "Turn your waste into cash with just a few taps. We make recycling easy and profitable.",
       icon: (

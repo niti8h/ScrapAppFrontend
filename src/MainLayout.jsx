@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Outlet, useLocation, useNavigate } from 'react-router-dom';
-
+import { APP_NAME } from './environment';
 const MainLayout = ({ children }) => {
   const [isDrawerOpen, setIsDrawerOpen] = useState(false);
   const location = useLocation();
@@ -122,7 +122,7 @@ useEffect(() => {
     },
     {
       id: 'about',
-      name: 'About KabadWala',
+      name: 'About '+APP_NAME,
       icon: (
         <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
@@ -178,7 +178,7 @@ useEffect(() => {
               <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16" />
             </svg>
           </div>
-          <span className="text-lg font-bold text-gray-800">KabadWala</span>
+          <span className="text-lg font-bold text-gray-800">{APP_NAME}</span>
         </div>
 
         {/* Notification Button */}
@@ -218,7 +218,7 @@ useEffect(() => {
       {/* Left Drawer Overlay */}
       {isDrawerOpen && (
         <div 
-          className="fixed inset-0 bg-black bg-opacity-50 z-40 transition-opacity duration-300"
+          className="fixed inset-0 bg-black/60 bg-opacity-50 z-40 transition-opacity duration-300"
           onClick={toggleDrawer}
         />
       )}
@@ -234,7 +234,7 @@ useEffect(() => {
           <div className="flex items-center justify-between">
             <div className="flex items-center space-x-3">
               <div className="w-12 h-12 bg-white bg-opacity-20 rounded-full flex items-center justify-center">
-                <span className="text-lg font-bold">JD</span>
+                <span className="text-lg font-bold text-black">JD</span>
               </div>
               <div>
                 <h3 className="font-semibold text-lg">John Doe</h3>
@@ -243,7 +243,7 @@ useEffect(() => {
             </div>
             <button
               onClick={toggleDrawer}
-              className="p-2 hover:bg-white hover:bg-opacity-20 rounded-lg transition-colors"
+              className="p-2 hover:bg-white hover:text-black hover:bg-opacity-20 rounded-lg transition-colors"
             >
               <svg className="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M6 18L18 6M6 6l12 12" />

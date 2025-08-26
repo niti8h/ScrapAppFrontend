@@ -1,6 +1,6 @@
 import React, { useState, useRef, useEffect } from 'react';
 import { useNavigate } from 'react-router-dom';
-
+import { APP_NAME } from '../environment';
 const LoginPage = () => {
   const [step, setStep] = useState(1); // 1 for details, 2 for OTP
   const [formData, setFormData] = useState({
@@ -94,7 +94,7 @@ const LoginPage = () => {
     // Simulate API call
     setTimeout(() => {
       setIsLoading(false);
-      alert('Login successful! Welcome to KabadWala');
+      alert('Login successful! Welcome to '+APP_NAME);
       // Navigate to main app
       navigation('/user/home');
       localStorage.setItem('loginCompleted', 'true');
@@ -130,7 +130,7 @@ const LoginPage = () => {
                 </svg>
               </div>
               <h1 className="text-3xl font-bold text-gray-800 mb-2">
-                {step === 1 ? 'Welcome to KabadWala' : 'Verify Your Number'}
+                {step === 1 ? 'Welcome to '+APP_NAME : 'Verify Your Number'}
               </h1>
               <p className="text-gray-600">
                 {step === 1 

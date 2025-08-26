@@ -41,7 +41,7 @@ const navigation = useNavigate();
       {/* Welcome Banner */}
       <div className="bg-gradient-to-br from-green-500 to-emerald-600 px-4 py-8 text-white">
         <div className="mb-6">
-          <h1 className="text-2xl font-bold mb-2">Good Evening, John! 👋</h1>
+          <h1 className="text-2xl font-bold mb-2">Good Evening, Nitish! 👋</h1>
           <p className="text-green-100">Ready to turn your scrap into cash?</p>
         </div>
         
